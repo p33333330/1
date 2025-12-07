@@ -1,0 +1,8 @@
+{
+  "name": "Motion Puppet React",
+  "description": "A real-time interactive audio-visual experience where a digital puppet and music respond to your movements using P5.js and Tone.js.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
